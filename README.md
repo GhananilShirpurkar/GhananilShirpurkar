@@ -1,53 +1,44 @@
-<h1 align="center">Hey <img src="https://raw.githubusercontent.com/SP-XD/SP-XD/refs/heads/main/images/Developer.gif" height="30px" width="30px"> I'm Ghananil Shirpurkar</h1>
+## Profile
 
-<img src="https://i.pinimg.com/originals/42/b4/22/42b4229a9ec3145edaa895b2415dd720.gif" alt="Banner" width="100%" />
-
-## 📌 About Me
-- 💡 <em>BTech IT @ SGGSIE&T Nanded (2028) · President, HackIT · Building AI systems, agentic pipelines, and full-stack products with a focus on AI-in-security.</em>
-
-## 📊 GitHub Stats & Trophies
 <p align="center">
-  <!-- <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=header_image&amp;utm_content=ghananilshirpurkar"><img src="https://www.gitskins.com/api/section/stats?username=ghananilshirpurkar&theme=github-dark&mode=dark" alt="ghananilshirpurkar's GitHub Stats" width="49%" /></a> -->
-  <img src="https://streak-stats.demolab.com/?user=ghananilshirpurkar&theme=nightowl&hide_border=true&cache_seconds=86400" alt="ghananilshirpurkar's GitHub Streak"  />
+  <img src="https://www.gitskins.com/api/section/hero?username=ghananilshirpurkar&theme=zen&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F172394468%3Fu%3D6d72d9e0c137ec823d06366f7e1f63339354abc2%26v%3D4" alt="ghananilshirpurkar hero visual" />
 </p>
 
-<!-- <p align="center">
-  <img src="https://www.gitskins.com/api/section/stack?username=ghananilshirpurkar&theme=github-dark&mode=dark" alt="Top Languages" />
-</p> -->
+**Ghananil Shirpurkar** · Frontend or full-stack engineer
+
+## Activity
+
 <p align="center">
-  <img src="https://www.gitskins.com/api/section/stats?username=ghananilshirpurkar&theme=github-dark&mode=dark" alt="Ghananil Shirpurkar's GitHub Trophies" />
-</p>
-<p align="center">
-  <img height="280em" src="https://www.gitskins.com/api/section/heatmap?username=ghananilshirpurkar&theme=github-dark&mode=dark" alt="ghananilshirpurkar's Activity Graph" />
+  <img src="https://www.gitskins.com/api/section/heatmap?username=ghananilshirpurkar&theme=zen" alt="ghananilshirpurkar contribution activity" />
 </p>
 
-## 🛠️ Languages & Tools
+## About
 
-> ## Programming Languages
-<p align="center"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="Python" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg" alt="C" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="C++" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="Java" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="JavaScript" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-original.svg" alt="TypeScript" width="48" height="48" style="margin: 4px;" /> </p>
+> Building useful things and learning in public.
 
-> ## Frontend
-<p align="center"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original.svg" alt="React" width="48" height="48" style="margin: 4px;" /> <img src="https://cdn.worldvectorlogo.com/logos/nextjs-2.svg" alt="Next.js" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original.svg" alt="HTML5" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original.svg" alt="CSS3" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/tailwindcss/tailwindcss-icon.svg" alt="Tailwind CSS" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/bootstrap/bootstrap-plain.svg" alt="Bootstrap" width="48" height="48" style="margin: 4px;" /></p>
+- 👥 **13** followers · **8** following
 
-> ## Backend
-<p align="center"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original.svg" alt="Node.js" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/express/express-original.svg" alt="Express.js" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/fastapi/fastapi-original.svg" alt="FastAPI" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/django/django-plain.svg" alt="Django" width="48" height="48" style="margin: 4px;" /></p>
+*Small, useful work over vague claims.*
 
-> ## Database
-<p align="center"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original.svg" alt="MySQL" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original.svg" alt="PostgreSQL" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original.svg" alt="MongoDB" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/redis/redis-original.svg" alt="Redis" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/sqlite/sqlite-icon.svg" alt="SQLite" width="48" height="48" style="margin: 4px;" /></p>
+## Stack
 
-> ## DevOps & Cloud
-<p align="center"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original.svg" alt="Docker" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/kubernetes/kubernetes-icon.svg" alt="Kubernetes" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/amazon_aws/amazon_aws-icon.svg" alt="AWS" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/google_cloud/google_cloud-icon.svg" alt="Google Cloud" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/microsoft_azure/microsoft_azure-icon.svg" alt="Azure" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/jenkins/jenkins-icon.svg" alt="Jenkins" width="48" height="48" style="margin: 4px;" /></p>
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black) ![CSS](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white) ![TypeScript](https://img.shields.io/badge/TypeScript-007ACC?style=for-the-badge&logo=typescript&logoColor=white) ![HTML](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white) ![Shell](https://img.shields.io/badge/Shell-4EAA25?style=for-the-badge&logo=gnubash&logoColor=white) `Makefile` `Dockerfile`
 
-> ## AI & Tools
-<p align="center"><img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="Git" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/visualstudio_code/visualstudio_code-icon.svg" alt="VS Code" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/langchain-ai/langchain/master/docs/static/img/langchain_icon.png" alt="LangChain" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/langchain-ai/langgraph/main/docs/docs/static/img/langgraph_icon.png" alt="LangGraph" width="48" height="48" style="margin: 4px;" /></p>
+## Signals
 
-## 🔗 Connect with Me
-<p align="center"><a href="https://www.linkedin.com/in/ghananil-shirpurkar" target="_blank"><img src="https://raw.githubusercontent.com/gauravghongde/social-icons/9d939e1c5b7ea4a24ac39c3e4631970c0aa1b920/SVG/Color/LinkedIN.svg" alt="LinkedIN" width="40" height="40" style="margin: 0 8px;"/></a> <a href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=shirpurkarghananil@gmail.com&amp;su=Connecting%20with%20Ghananil%20Shirpurkar" target="_blank"><img src="https://raw.githubusercontent.com/gauravghongde/social-icons/9d939e1c5b7ea4a24ac39c3e4631970c0aa1b920/SVG/Color/Gmail.svg" alt="Gmail" width="40" height="40" style="margin: 0 8px;"/></a></p>
+<p align="center">
+  <img src="https://www.gitskins.com/api/section/stats?username=ghananilshirpurkar&theme=zen&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F172394468%3Fu%3D6d72d9e0c137ec823d06366f7e1f63339354abc2%26v%3D4" alt="ghananilshirpurkar stats visual" />
+</p>
 
-<div align="center">
-  <!---->
-</div>
+**repos:** 19 · **stars:** 1 · **contributions:** 1,344 · **followers:** 13
 
-<p align="center"><sub>Ghananil Shirpurkar</sub></p>
+## Projects
 
-<p align="center"><sub>Ghananil Shirpurkar · <a href="https://www.gitskins.com/readme-generator?template=community-data-science-5h56">Data Science</a> template by <a href="https://www.gitskins.com/creators/Jyotirmay-ai">@Jyotirmay-ai</a> · generated with <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=footer&amp;utm_content=ghananilshirpurkar">GitSkins</a></sub></p>
+- **[wisp](https://github.com/GhananilShirpurkar/wisp)** — A quiet Linux desktop spirit with local Ollama vision, consent-based screen sharing, and durable Temporal workflows. Development preview. · ⭐ 1
+- **[mossmail](https://github.com/GhananilShirpurkar/mossmail)** — Read-only Gmail triage with transparent rules and local decisions. · ⭐ 0
+- **[pitchcraft-local](https://github.com/GhananilShirpurkar/pitchcraft-local)** — Privacy-first local AI proposal drafting with Ollama, validated JSON, and deterministic Decimal pricing. · ⭐ 0
+- **[ChronoDump](https://github.com/GhananilShirpurkar/ChronoDump)** — Featured public work · ⭐ 0
+- **[Cipher-Watch](https://github.com/GhananilShirpurkar/Cipher-Watch)** — Featured public work · ⭐ 0
+- **[CommitGuard](https://github.com/GhananilShirpurkar/CommitGuard)** — Automated PR Evaluation &amp; Merge Infrastructure for HackIT CommitRush · ⭐ 0
+
+<p align="center"><sub>Ghananil Shirpurkar · <a href="https://www.gitskins.com/readme-generator?template=community-minimalissia-k453">Minimalissia</a> template by <a href="https://www.gitskins.com/creators/canvabouys">@canvabouys</a> · generated with <a href="https://www.gitskins.com/readme-generator">GitSkins</a></sub></p>
