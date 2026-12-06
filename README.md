@@ -1,58 +1,40 @@
-<div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:0d1117,50:1b3027,100:0d1117&height=125&section=header&text=Ghananil%20Shirpurkar&fontSize=34&fontColor=f0f6fc&fontAlignY=42&desc=Applied%20AI%20%20%C2%B7%20%20Backend%20Systems&descSize=14&descColor=a8c9b2&descAlignY=72" width="100%" alt="Ghananil Shirpurkar — Applied AI and Backend Systems" />
+<h1 align="center">Ghananil Shirpurkar</h1>
+<p align="center"><b>Aldrek</b> · BTech IT @ SGGSIE&T Nanded (2028) · President, HackIT</p>
 
-  <p>
-    <a href="https://portfolio-ghananil-shirpurkar.vercel.app/">Portfolio</a> ·
-    <a href="https://github.com/GhananilShirpurkar">GitHub</a> ·
-    <a href="https://www.linkedin.com/in/ghananil-shirpurkar23">LinkedIn</a> ·
-    <a href="mailto:shirpurkarghananil@gmail.com">Email</a>
-  </p>
-</div>
+## About
+I build AI systems that do real work: agents, agentic pipelines, and the full-stack products around them. I'm adding cybersecurity as a parallel track, with AI-in-security as the core angle. I build things I actually use first, then polish them.
 
-I build applied AI and backend systems, with an interest in retrieval, agent workflows, and making software reliable beyond a demo.
+Currently building **Trace**, a CLI agent that investigates why a dev environment is broken and safely repairs it.
 
-## Selected work
+## Projects
 
-**[Lexis](https://github.com/GhananilShirpurkar/Lexis)**  
-Document Q&A with retrieval-augmented generation, workspace isolation, and streamed responses.
-
-**[Medisync](https://github.com/GhananilShirpurkar/Medisync)**  
-A multi-agent pharmacy workflow with rule-based safety checks.
-
-**[SafeGuard-AI](https://github.com/GhananilShirpurkar/SafeGuard-AI)**  
-Lightweight, on-device scam detection for mobile.
-
-**[Miru](https://github.com/GhananilShirpurkar/Miru)**  
-An anime discovery app with a [live demo](https://miru-anitrack.vercel.app).
-
-**[CommitGuard](https://github.com/GhananilShirpurkar/CommitGuard)**  
-Pull request validation using GitHub Actions.
+| Project | What it is | Stack |
+|---|---|---|
+| [**Lexis**](https://github.com/GhananilShirpurkar/Lexis) | RAG document QA app, deployed and working | LlamaIndex, FastAPI, React/Vite, Redis, Render + Vercel |
+| [**MossMail**](https://github.com/GhananilShirpurkar/mossmail) | Read-only Gmail triage app, grown from a Hacktoberfest weekend prototype | Python, Streamlit, Temporal, Gemini/Ollama (optional) |
+| [**IssueHawk**](https://github.com/GhananilShirpurkar/IssueHawk) | Daily OSS issue scout that sends GitHub issues to my inbox | Automation workflow, Resend |
+| [**Cipher-Watch**](https://github.com/GhananilShirpurkar/Cipher-Watch) | TODO: one-line description | TODO |
+| [**MediSync**](https://github.com/GhananilShirpurkar/MediSync) | TODO: one-line description | TODO |
 
 ## Stack
+**Languages:** Python · JavaScript
+**Backend / AI:** FastAPI · LlamaIndex · Temporal · Streamlit
+**Frontend:** React · Vite · Tailwind CSS
+**Data / Infra:** Redis · SQLite · Render · Vercel
+**Tools:** Git · GitHub · VS Code
 
-<div align="center">
-  <img src="https://skillicons.dev/icons?i=python,fastapi,docker,linux,postgres,react,ts,git,githubactions&theme=dark" alt="Python, FastAPI, Docker, Linux, PostgreSQL, React, TypeScript, Git, and GitHub Actions" />
-</div>
+## Currently
+- Building Trace (V1: diagnose and repair broken dev environments)
+- Cybersecurity fundamentals and AI-in-security
+- DSA in Python, GATE 2027 prep
+- Running HackIT at SGGSIE&T Nanded
 
-**AI & agent systems**  
-LangGraph · Google ADK · LangChain · RAG · Embeddings · Vector search
+## Connect
+<p>
+  <a href="https://www.linkedin.com/in/YOUR-HANDLE"><img src="https://raw.githubusercontent.com/gauravghongde/social-icons/9d939e1c5b7ea4a24ac39c3e4631970c0aa1b920/SVG/Color/LinkedIN.svg" alt="LinkedIn" width="36" height="36"/></a>
+  <a href="mailto:shirpurkarghananil@gmail.com"><img src="https://raw.githubusercontent.com/gauravghongde/social-icons/9d939e1c5b7ea4a24ac39c3e4631970c0aa1b920/SVG/Color/Gmail.svg" alt="Email" width="36" height="36"/></a>
+</p>
 
-**Backend & data**  
-Python · FastAPI · Django / DRF · PostgreSQL · ChromaDB · REST APIs
-
-**Tools & infrastructure**  
-Docker · Linux · Git · GitHub Actions · CI/CD
-
-**Frontend**  
-React · TypeScript · Vite · Tailwind CSS
-
-## GitHub activity
-
-<div align="center">
-  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=GhananilShirpurkar&show_icons=true&hide_border=true&bg_color=0d1117&title_color=a8c9b2&icon_color=a8c9b2&text_color=c9d1d9&rank_icon=github" alt="GitHub profile stats" />
-  <img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=GhananilShirpurkar&layout=compact&hide_border=true&bg_color=0d1117&title_color=a8c9b2&text_color=c9d1d9&langs_count=6" alt="Most used programming languages" />
-</div>
-
-<div align="center">
-  <img width="70%" src="https://streak-stats.demolab.com?user=GhananilShirpurkar&hide_border=true&background=0d1117&ring=a8c9b2&fire=cbd9b4&currStreakLabel=a8c9b2&sideLabels=c9d1d9&dates=8b949e&currStreakNum=f0f6fc&sideNums=f0f6fc" alt="GitHub contribution streak" />
-</div>
+<p align="center">
+  <img src="https://streak-stats.demolab.com/?user=GhananilShirpurkar&theme=nightowl&hide_border=true" alt="GitHub streak" />
+</p>
